@@ -1,6 +1,6 @@
-# AutobootModule (grantendo fork)
+# AutobootModule-plus
 
-> **This is not an official Aroma build.** It's a fork of [wiiu-env/AutobootModule](https://github.com/wiiu-env/AutobootModule) v0.3.2 with four changes that aren't in the official build yet. The menu shows "v0.3.2 (grantendo fork)" in its top-right corner. Problems with this build belong here, not in wiiu-env's issues.
+> **This is not an official Aroma build.** AutobootModule-plus is a fork of [wiiu-env/AutobootModule](https://github.com/wiiu-env/AutobootModule) v0.3.2 with four changes that aren't in the official build yet. The menu shows "v0.3.2-plus.1" in its top-right corner. Problems with this build belong here, not in wiiu-env's issues.
 
 What it adds:
 - **vWii titles start with no GamePad connected** (wiiu-env/AutobootModule#67), opened upstream as wiiu-env/AutobootModule#70. Based on [@patapovich](https://github.com/patapovich)'s wiiu-env/AutobootModule#69 (his commits keep his name), plus a GamePad check over its radio link and a GamePad pipe fix that let the launch go through.
@@ -99,4 +99,4 @@ docker run -it --rm -v ${PWD}:/project autobootmodule-builder make clean
 - Crementif
 - patapovich (no-GamePad vWii launch, wiiu-env/AutobootModule#69)
 - razor85 (custom boot entries, wiiu-env/AutobootModule#25)
-- grantendo (this fork)
+- grantendo (AutobootModule-plus)
